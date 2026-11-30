@@ -37,17 +37,18 @@ Each repository says what its results can and cannot support. Most are explorato
 | [Hakaluki Haor wetland and methane](https://github.com/Bipul-roy-AI/Hakaluki-Haor-Wetland-Methane-Research) | 84 months (2019-2025) of Sentinel-1 (214 acquisitions), CHIRPS, ERA5-Land and TROPOMI data. Low-backscatter area follows the monsoon, but a rainfall-based Ridge model did not consistently beat a month-median baseline. TROPOMI methane covers 69 of 84 months and is mostly missing in the wet season. Includes an ESA Biomass P-band pilot (October 2026). | Exploratory analyses complete |
 | [CHT soil-moisture gap filling](https://github.com/Bipul-roy-AI/cht-soil-moisture-gapfilling) | Only 7.11% of 248,400 sampled SMAP records passed quality screening. On held-out 2022 records, XGBoost with radar and vegetation predictors reached RMSE 0.0555 m³/m³ against 0.0701 for a calendar-month baseline. The reference is the SMAP product, not field measurements. | Experiment complete, not ground validated |
 | [Dhaka air quality and climate](https://github.com/Bipul-roy-AI/Dhaka-Air-Quality-Climate-Research) | 312 monthly records (2000-2025) combining PM2.5, MODIS AOD, Sentinel-5P NO2 and ERA5-Land. The PM2.5 series shifts abruptly around August 2022, when the observation count also changes, so trend results carry that caveat. | Exploratory, provenance review ongoing |
+| [Urban Forestry GeoAI](https://github.com/Bipul-roy-AI/Urban-Forestry-GEOAI) | Research prototype for a Third Avenue, Mott Haven (South Bronx, New York City) pilot. It recommends a tree species and soil treatment for each planting space, defers spaces whose tree records conflict, and weighs cooling against allergy, ozone and ecology trade-offs. A condition-risk score reached AUC 0.779 under spatial cross-validation, for ranking only. Revised after an external audit. | Remote screening and simulation, not field validated |
 | [Bangladesh crop phenology](https://github.com/Bipul-roy-AI/bangladesh-crop-phenology) | Detects candidate growth cycles from Earth Engine time series and audits the AgriclimateBD crop-calendar data. The first export (Barguna) has been processed. | Prototype, no field validation |
 | [SAR flood segmentation](https://github.com/Bipul-roy-AI/Flood_segementation_sar_Bangladesh) | Does pre-event SAR context reduce confusion between existing water and new inundation? Compares water and change rules with a small U-Net on the same splits. | Code and CPU checks done, no Bangladesh results yet |
-| [Aerosol-cloud interactions](https://github.com/Bipul-roy-AI/AEROSOL-CLOUD-CLIMATE-INTERACTIONS) | Literature review, dataset catalog and pilot protocol for satellite aerosol-cloud analysis over the northern Bay of Bengal. | Study design, no data analyzed |
 
 ## Hydraulic modelling tools
 
-ArcMap 10.8 toolboxes for preparing and checking drainage model inputs.
+ArcMap 10.8 toolboxes for preparing, checking and coupling drainage and flood model inputs.
 
 | Tool | What it does |
 | :--- | :--- |
 | [MIKE model cross-check](https://github.com/Bipul-roy-AI/DHI_MIKE_m11-mu-m21fm-crosscheck) | Compares pipe and node shapefiles with MIKE 11, MIKE+ and MIKE 21 FM files and writes CSV reports of differing and missing values. Includes batch checking across several M21FM files. |
+| [Mike Flood Setup](https://github.com/Bipul-roy-AI/Mike_Flood_Setup) | Writes the `.couple` file for a MIKE FLOOD Classic 2022 model, linking a MIKE 21 FM surface model to a MIKE 11 river model and/or a MIKE+ urban model. Does not change the input shapefiles or model files. |
 | [Pipe and culvert mesh tool](https://github.com/Bipul-roy-AI/Pipe-Culvert-Mesh-Tool) | Fills pipe and culvert inflow and outflow levels from mesh polygon elevations. |
 | [MU node attribute updater](https://github.com/Bipul-roy-AI/Mike-urban-network-node-updater) | Fills MU node attributes from pipe connectivity, optional DWG survey levels and mesh bathymetry. Backs up the shapefile before editing. |
 
@@ -55,6 +56,7 @@ ArcMap 10.8 toolboxes for preparing and checking drainage model inputs.
 
 | Tool | What it does |
 | :--- | :--- |
+| [Field Atlas](https://github.com/Bipul-roy-AI/georesearch-intelligence) | Free dashboard ([open it](https://bipul-roy-ai.github.io/georesearch-intelligence/)) for searching and tracking journal literature across GIS, remote sensing, geography, atmospheric science, public health and GeoAI. Searches 50 sources, including Crossref, OpenAlex and PubMed, with a daily paper feed, journal catalogue, topic classification and RIS export. |
 | [Universal Satellite](https://github.com/Bipul-roy-AI/Universal-Satellite) | Searches 30 satellite and environmental data sources, downloads assets and computes spectral indices (280 formulas) from QGIS, ArcGIS Pro, Python or Node/TypeScript. |
 | [Earth Engine Research Workbench](https://github.com/Bipul-roy-AI/gee_interactive_downloader) | Local Streamlit app that exports GeoTIFFs, CSV time series and JSON method records, with scene IDs and processing settings kept alongside the data. |
 | [Sentinel Data Toolbox for QGIS](https://github.com/Bipul-roy-AI/qgis-sentinel-toolbox) | QGIS plugin for searching, downloading and preprocessing Sentinel-1 and Sentinel-2 imagery, using Planetary Computer or Copernicus Data Space. |
@@ -63,6 +65,7 @@ ArcMap 10.8 toolboxes for preparing and checking drainage model inputs.
 | [Surface water analysis](https://github.com/Bipul-roy-AI/Bangladesh-surface-water-analysis) | Earth Engine monsoon and dry-season surface water extent for Bangladesh, with a mangrove NDVI filter. |
 | [Water balance and recharge](https://github.com/Bipul-roy-AI/gee-water-balance-recharge-bangladesh) | Screening-level groundwater recharge for Bangladesh in 2022 from IMERG, MODIS ET and GLDAS. |
 | [LULC classification engine](https://github.com/Bipul-roy-AI/gee-lulc-research-engine) | Earth Engine land-cover classification with Random Forest, SVM and CART and server-side K-fold validation. |
+| [Bangladesh GEE Analysis](https://github.com/Bipul-roy-AI/GEE_Analysis) | Bangladesh adaptations of 245 Earth Engine tutorial files in 15 themes, plus a Python toolkit with 16 national workflows and a sequential export runner. Not yet run against Earth Engine, so outputs are unverified. |
 | [Topographic soil-moisture controls](https://github.com/Bipul-roy-AI/topographic-soil-moisture-controls) | Spatial cross-validation demo on a synthetic soil-moisture target. |
 
 ## Public project
@@ -89,18 +92,6 @@ ArcMap 10.8 toolboxes for preparing and checking drainage model inputs.
 
 - Graduate studies in GIS for Environment and Development, Jahangirnagar University, Bangladesh. Thesis on compound tidal-rainfall flooding in Chattogram's khal system.
 - BSc in Geography and Environment, Shahjalal University of Science & Technology, Bangladesh (2024). Thesis on dengue spatial epidemiology in Chattogram.
-
-## Manuscripts and presentations
-
-Listed as manuscripts; no publication or peer-review status is claimed here.
-
-- Decades of Transformation: Quantifying the Effects of Urbanization on the Hydroclimate of Dhaka, Bangladesh (2025)
-- Vector-Borne Infectious Diseases of Chattogram City: A Geo-Spatial Investigation on Dengue-Infected Patients and Breeding Sites of Aedes Mosquitoes (2025)
-
-Conference presentations:
-
-- Spatial Dynamics of Environment, Socioeconomics & Public Health in Urban Transport Hubs: A Case Study in Sylhet City Corporation. RURS 1st International Student Conference and Research Fair, 2024.
-- Enhancing the Learning Experience: Exploring the Integration of Technology in University Classrooms. BIGM National Conference, 2024.
 
 ## Tools
 
