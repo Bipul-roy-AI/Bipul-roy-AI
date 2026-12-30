@@ -15,6 +15,12 @@
 
 ---
 
+## Contact
+
+I'm open to collaboration on hydrodynamic modelling, environmental remote sensing, geospatial automation and spatial epidemiology.
+
+[Email](mailto:bipulroyedu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bipul-roy-635140171/) · [Portfolio](https://bipul-roy-ai.github.io/)
+
 ## About
 
 I'm a GIS analyst and geospatial researcher in Bangladesh. My work covers hydrodynamic flood modelling, satellite-based environmental monitoring, and the Python, QGIS and Google Earth Engine tools I build to make that work repeatable.
@@ -29,8 +35,6 @@ I work remotely as a GIS Analyst at SPEKTER GmbH (Germany), preparing data for c
 - Environmental health: air pollution, urban heat, dengue and spatial epidemiology
 
 ## Research
-
-Each study has a write-up on my [portfolio](https://bipul-roy-ai.github.io/#research) and, where a repository exists, the code and data. Most of the work is exploratory and not validated against field measurements. Every entry below says what its result cannot show.
 
 ### Wetlands and ecohydrology
 
@@ -97,8 +101,8 @@ ArcMap 10.8 toolboxes for preparing, checking and coupling drainage and flood mo
 
 ## Education
 
-- Graduate studies in GIS for Environment and Development, Jahangirnagar University, Bangladesh. Thesis on compound tidal-rainfall flooding in Chattogram's khal system.
-- BSc in Geography and Environment, Shahjalal University of Science & Technology, Bangladesh (2024). Thesis on dengue spatial epidemiology in Chattogram.
+- MS in GIS for Environment and Development (in progress), Jahangirnagar University, Bangladesh
+- BSc in Geography and Environment, Department of Geography and Environment, Shahjalal University of Science & Technology, Bangladesh (2024)
 
 ## Tools
 
@@ -110,9 +114,3 @@ ArcMap 10.8 toolboxes for preparing, checking and coupling drainage and flood mo
 
 - GIS instructor at School of Research, teaching spatial analysis and map visualisation
 - Rapid flood mapping and vulnerability assessment during the 2024 Feni-Cumilla floods
-
-## Contact
-
-I'm open to collaboration on hydrodynamic modelling, environmental remote sensing, geospatial automation and spatial epidemiology.
-
-[Email](mailto:bipulroyedu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bipul-roy-635140171/) · [Portfolio](https://bipul-roy-ai.github.io/)
