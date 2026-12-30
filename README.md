@@ -54,10 +54,6 @@ I work remotely as a GIS Analyst at SPEKTER GmbH (Germany), preparing data for c
 | **Dhaka air quality**<br>[Study](https://bipul-roy-ai.github.io/#study-dhaka) · [Code](https://github.com/Bipul-roy-AI/Dhaka-Air-Quality-Climate-Research) | How do PM₂.₅, weather and atmospheric conditions vary by season in Dhaka? Observed U.S. Embassy PM₂.₅ (2016-2021), NASA POWER meteorology and a credited reproduction of the HyAQMet regional data (2017-2022). | Winter mean PM₂.₅ is 172.02 µg/m³ against 33.53 in the monsoon. The short-period trend is uncertain. Regional CAMS values track the monitor (r = 0.897 over 1,752 days) with a bias of +16.15 µg/m³. |
 | **ShasthoPath: healthcare access in Bangladesh**<br>[Study](https://bipul-roy-ai.github.io/#study-shasthopath) · [Live map](https://bipul-roy-ai.github.io/Health_care_accessibility/) · [Code](https://github.com/Bipul-roy-AI/Health_care_accessibility) | How far are people from care, and how does flooding change that? 39,442 DGHS facility records linked to the 2022 census on a 1 km grid, with travel time, inequality, spatial clusters and satellite flood maps for 2000-2025. The map is in English and Bangla. | Median travel time is 7.2 minutes to any hospital but 49.6 to a blood bank. In the June to August 2020 flood scenario, 8.4 million people lose a hospital within 60 minutes. This is a stress test, not a count of people cut off. |
 
-## Manuscripts
-
-- Saha, G., Rafi, & Roy, B. (2025). Decades of transformation: Quantifying the effects of urbanisation on the hydroclimate of Dhaka, Bangladesh. Manuscript under review.
-
 ## Methods and software
 
 ### Hydraulic modelling tools
