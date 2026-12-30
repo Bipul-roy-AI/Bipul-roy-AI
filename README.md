@@ -101,8 +101,8 @@ ArcMap 10.8 toolboxes for preparing, checking and coupling drainage and flood mo
 
 ## Education
 
-- MS in GIS for Environment and Development (in progress), Jahangirnagar University, Bangladesh
-- BSc in Geography and Environment, Department of Geography and Environment, Shahjalal University of Science & Technology, Bangladesh (2024)
+- MS in GIS for Environment and Development, Department of Geography, Jahangirnagar University, Dhaka, Bangladesh, 06/2024 to present (expected March 2027)
+- BS in Geography and Environment, Department of Geography and Environment, Shahjalal University of Science and Technology (SUST), Sylhet, Bangladesh, 02/2019 to 03/2024
 
 ## Tools
 
